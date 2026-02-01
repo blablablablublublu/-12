@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ExpressionCalculatorTests/ExpressionCalculatorTests.csproj" />
+  <Project Path="КПЗЛаб12/КПЗЛаб12.csproj" />
+</Solution>
